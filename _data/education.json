@@ -6,10 +6,10 @@
     "organization": "Xiangtan University",
     "url": "https://www.xtu.edu.cn/",
     "logo": "/images/xtu.png",
-    "degree": "B.E. in Communication Engineering",
+    "degree": "",
     "date_start": "09/2023",
     "date_end": "Present",
-    "details_html": "<a href='https://aei.xtu.edu.cn/'>College of Automation and Electronic Information</a>"
+    "details_html": "<strong>B.E. at <a href='https://aei.xtu.edu.cn/'>School of Automation and Electronic Information</a></strong>"
   },
   {
     "id": "graduate",

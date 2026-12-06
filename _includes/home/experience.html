@@ -20,7 +20,7 @@
       <h3 class="timeline-org">{% include home/organization.html item=degree %}</h3>
       <p class="timeline-description timeline-description--emphasis">{{ degree.degree | escape }}</p>
       {% if degree.details_html %}<p class="timeline-description">{{ degree.details_html }}</p>{% endif %}
-      <p class="timeline-date">{{ degree.date_start | escape }} – {{ degree.date_end | escape }}</p>
+      <p class="timeline-date">{{ degree.date_start | escape }}{% if degree.date_end and degree.date_end != "" %} – {{ degree.date_end | escape }}{% endif %}</p>
     </header>
     <div class="timeline-axis" aria-hidden="true"></div>
     {% assign placements = site.data.experience | where: "education_id", degree.id %}
