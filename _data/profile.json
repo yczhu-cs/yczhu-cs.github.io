@@ -1,28 +1,23 @@
 {
   "roles": [
     {
-      "title": "Your Academic Role",
-      "organization": "Your University",
-      "url": "https://example.org/"
-    },
-    {
-      "title": "Your Research Role",
-      "organization": "Your Research Lab",
-      "url": "https://example.org/"
+      "title": "Incoming M.S. Student",
+      "organization": "East China Normal University",
+      "url": "https://www.ecnu.edu.cn/"
     }
   ],
-  "intro_html": "<p>Introduce yourself here. Describe <strong>your research area</strong>, the questions you study, and the methods you use.</p>",
-  "motto": "Your motto or photo caption",
+  "intro_html": "<p>My research interests lie in <strong>Embodied AI</strong>, <strong>Active Perception</strong>, and <strong>Multimodal Learning</strong>.</p>",
+  "motto": "",
   "bios": [
     {
       "lang": "en",
       "label": "English",
-      "html": "<p>Write your English biography here. Introduce your background, your current work, and the topics you would like to collaborate on.</p>"
+      "html": "<p>I am an incoming M.S. student at East China Normal University (ECNU) and currently an undergraduate at Xiangtan University. My research focuses on embodied AI, active perception, and multimodal learning.</p>"
     },
     {
       "lang": "zh-CN",
       "label": "中文",
-      "html": "<p>在这里填写你的中文介绍，包括学术背景、目前的研究方向，以及希望交流或合作的话题。</p>"
+      "html": "<p>我是华东师范大学准硕士研究生，目前本科就读于湘潭大学。我的研究方向主要包括具身智能、主动感知与多模态学习。</p>"
     }
   ]
 }
