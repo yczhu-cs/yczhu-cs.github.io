@@ -4,7 +4,11 @@
     <p class="timeline-date">{{ placement.date_start | escape }} – {{ placement.date_end | escape }}</p>
     <h4 class="timeline-org">{% include home/organization.html item=placement %}</h4>
     <p class="timeline-role">{{ placement.role | escape }}</p>
-    {% if placement.description %}<p class="timeline-description">{{ placement.description | escape }}</p>{% endif %}
+    {% if placement.description_html and placement.description_html != "" %}
+    <p class="timeline-description">{{ placement.description_html }}</p>
+    {% elsif placement.description %}
+    <p class="timeline-description">{{ placement.description | escape }}</p>
+    {% endif %}
   </li>
   {% endfor %}
 </ol>
