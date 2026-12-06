@@ -1,25 +1,25 @@
 # Identity: edit this section first. Empty social fields are hidden.
 locale: en-US
-title: Academic Homepage
+title: Yucheng Zhu
 title_separator: "·"
-name: &name "Your Name"
-description: "Research, publications, projects, and notes from Your Name."
+name: &name "Yucheng Zhu"
+description: "Personal academic homepage of Yucheng Zhu."
 # Leave these unset for GitHub Pages auto-discovery, or set explicit values.
-url: # https://your-username.github.io (no trailing slash)
-baseurl: # "" for username.github.io; /repository-name for a project site
-repository: # your-username/your-repository
+url: "https://yczhu-cs.github.io"
+baseurl: ""
+repository: "yczhu-cs/yczhu-cs.github.io"
 author:
   name: *name
-  name_zh: "你的名字"
-  avatar: placeholders/avatar.svg # relative to images/
-  bio: "Researcher · Your research area"
-  location: "City, Country"
-  email: "name@example.com"
+  name_zh: "朱煜程"
+  avatar: placeholders/avatar.svg
+  bio: "Embodied AI · Active Perception"
+  location: "Shanghai, China"
+  email: "yczhu.cs@gmail.com"
   uri: # full URL
   pronouns:
-  twitter: "your_username" # replace with your username
-  googlescholar: "https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" # full profile URL
-  github: "your-github-username" # replace with your username
+  twitter: "" # replace with your username
+  googlescholar: "" # full profile URL
+  github: "yczhu-cs" # replace with your username
   orcid:
   linkedin: # username
   XiaoHongShu: # full RedNote profile URL
