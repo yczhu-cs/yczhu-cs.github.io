@@ -1,57 +1,27 @@
 [
   {
-    "id": "example-paper-one",
-    "title": "Your First Paper Title",
-    "short_title": "Paper One",
-    "title_url": "https://example.org/",
-    "authors_html": "<strong>Your Name<sup>*</sup></strong>, First Coauthor<sup>*</sup>, Second Coauthor<sup>†</sup>",
-    "venue": "Your Conference, 2026",
-    "year": 2026,
+    "id": "ample",
+    "title": "AMPLE: Adaptive Monotonic Partial Alignment for Latent Event Modeling",
+    "short_title": "AMPLE",
+    "title_url": "",
+    "authors_html": "<strong>Yucheng Zhu</strong>, Liqi Yan<sup>†</sup>",
+    "venue": "AAAI, 2027",
+    "year": 2027,
     "featured": true,
-    "core_venue": "Your Conference",
-    "research_category": "Your First Research Area",
-    "keyword": "Your keyword",
-    "thumbnail": "/images/placeholders/publication.svg",
-    "thumbnail_alt": "Placeholder for your paper’s overview figure",
+    "core_venue": "AAAI",
+    "research_category": "Multimodal Learning",
+    "keyword": "Audio-Visual Understanding",
+    "thumbnail": "/images/papers/ample.svg",
+    "thumbnail_alt": "Overview of AMPLE",
     "links": [
       {
         "label": "Paper",
-        "url": "https://example.org/"
+        "url": "https://yczhu-cs.github.io/"
       },
       {
         "label": "Code",
-        "url": "https://example.com/"
+        "url": "https://yczhu-cs.github.io/"
       }
     ]
-  },
-  {
-    "id": "example-paper-two",
-    "title": "Your Second Paper Title",
-    "short_title": "Paper Two",
-    "title_url": "https://example.org/",
-    "authors_html": "First Coauthor, <strong>Your Name</strong>, Second Coauthor",
-    "venue": "Your Journal, 2025",
-    "year": 2025,
-    "core_venue": "Your Journal",
-    "research_category": "Your Second Research Area",
-    "keyword": "Your topic",
-    "thumbnail": "/images/placeholders/publication.svg",
-    "thumbnail_alt": "Placeholder for your paper’s overview figure",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://example.org/"
-      }
-    ]
-  },
-  {
-    "id": "example-paper-three",
-    "title": "Your Third Paper Title",
-    "authors_html": "First Coauthor, Second Coauthor, <strong>Your Name</strong>",
-    "venue": "Your Workshop, 2024",
-    "year": 2024,
-    "research_category": "Your Second Research Area",
-    "keyword": "Your keyword",
-    "links": []
   }
 ]
