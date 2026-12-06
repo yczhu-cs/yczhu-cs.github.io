@@ -11,7 +11,9 @@ redirect_from:
 {% include home/news.html %}
 {% include home/experience.html %}
 {% include home/publications.html %}
+{% comment %}
 {% include home/projects.html %}
+{% endcomment %}
 {% include home/blog.html %}
 {% include home/talks.html %}
 {% include home/reports.html %}

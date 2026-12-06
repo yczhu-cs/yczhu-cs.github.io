@@ -5,8 +5,8 @@ main:
     url: "/#experience"
   - title: Pub
     url: "/#publications"
-  - title: Project
-    url: "/#projects"
+  # - title: Project
+  #   url: "/#projects"
   - title: Blog
     url: "/#blog"
   - title: Talks
