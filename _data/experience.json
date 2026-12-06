@@ -1,29 +1,12 @@
 [
   {
     "education_id": "undergraduate",
-    "organization": "Your Host Organization",
-    "logo": "/images/placeholders/institution.svg",
-    "role": "Your Internship Title",
-    "date_start": "06/2022",
-    "date_end": "08/2022",
-    "description": "Describe your contribution during this internship."
-  },
-  {
-    "education_id": "undergraduate",
-    "organization": "Your Undergraduate Research Lab",
-    "logo": "/images/placeholders/institution.svg",
-    "role": "Your Research Role",
-    "date_start": "09/2023",
-    "date_end": "06/2024",
-    "description": "Add a research project or responsibility from this period."
-  },
-  {
-    "education_id": "graduate",
-    "organization": "Your Graduate Research Lab",
-    "logo": "/images/placeholders/institution.svg",
-    "role": "Your Current Role",
-    "date_start": "09/2024",
-    "date_end": "Present",
-    "description": "Describe your current research responsibilities."
+    "organization": "Hangzhou Dianzi University",
+    "url": "https://www.hdu.edu.cn/",
+    "logo": "/images/hdu.png",
+    "role": "Research Intern",
+    "date_start": "01/2026",
+    "date_end": "06/2026",
+    "description": "Advised by <a href='https://ylqi.github.io/'><strong>Prof. Liqi YAN</strong></a>. Research on audio-visual understanding and multimodal learning."
   }
 ]

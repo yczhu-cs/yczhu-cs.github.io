@@ -128,6 +128,10 @@ body::before {
 .timeline-period[hidden] { display: none; }
 .timeline-period { --period-color: var(--home-highlight); --period-line: #bd6470; --period-soft: #f8eef0; }
 .timeline-period:nth-of-type(even) { --period-color: var(--home-accent); --period-line: #477da5; --period-soft: #edf3f8; }
+#stage-2 {
+  --period-color: #9d2334;
+  --period-line: #b33c4d;
+}
 .timeline-school { padding: 4px 20px 10px; text-align: center; }
 .page__content .timeline-org { margin: 0; font: inherit; line-height: 1.35; }
 .timeline-org-badge { display: flex; align-items: center; gap: 8px; max-width: 100%; color: var(--home-ink); font-size: 14px; font-weight: 500; line-height: 1.35; text-decoration: none; }
