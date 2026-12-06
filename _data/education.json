@@ -1,26 +1,26 @@
 [
   {
     "id": "undergraduate",
-    "tab_label": "Bachelor’s",
-    "years": "2020–2024",
-    "organization": "Your Undergraduate University",
-    "url": "https://example.org/",
-    "logo": "/images/placeholders/institution.svg",
-    "degree": "Bachelor’s Degree in Your Field",
-    "date_start": "09/2020",
-    "date_end": "06/2024",
-    "details_html": "Add your thesis title or a focus of your undergraduate studies."
+    "tab_label": "Bachelor's",
+    "years": "2023–2027",
+    "organization": "Xiangtan University",
+    "url": "https://www.xtu.edu.cn/",
+    "logo": "/images/xtu.png",
+    "degree": "B.Eng. in Communication Engineering",
+    "date_start": "09/2023",
+    "date_end": "06/2027",
+    "details_html": ""
   },
   {
     "id": "graduate",
-    "tab_label": "Graduate",
-    "years": "2024–now",
-    "organization": "Your Graduate University",
-    "url": "https://example.org/",
-    "logo": "/images/placeholders/institution.svg",
-    "degree": "Graduate Degree in Your Field",
-    "date_start": "09/2024",
-    "date_end": "Present",
-    "details_html": "Add your research focus, supervisor, or thesis topic."
+    "tab_label": "Master's",
+    "years": "2027–",
+    "organization": "East China Normal University",
+    "url": "https://www.ecnu.edu.cn/",
+    "logo": "/images/ecnu.png",
+    "degree": "Incoming M.S. Student",
+    "date_start": "09/2027",
+    "date_end": "",
+    "details_html": "Research interests: Embodied AI and Active Perception."
   }
 ]
