@@ -7,13 +7,13 @@ main:
     url: "/#publications"
   # - title: Project
   #   url: "/#projects"
-  - title: Blog
-    url: "/#blog"
-  - title: Talks
-    url: "/#talks"
-  - title: Reports
-    url: "/#reports"
-  - title: Awards
-    url: "/#awards"
-  - title: Services
-    url: "/#services"
+  # - title: Blog
+  #   url: "/#blog"
+  # - title: Talks
+  #   url: "/#talks"
+  # - title: Reports
+  #   url: "/#reports"
+  # - title: Awards
+  #   url: "/#awards"
+  # - title: Services
+  #   url: "/#services"

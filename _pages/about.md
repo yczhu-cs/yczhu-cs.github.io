@@ -14,11 +14,13 @@ redirect_from:
 {% comment %}
 {% include home/projects.html %}
 {% endcomment %}
+{% comment %}
 {% include home/blog.html %}
 {% include home/talks.html %}
 {% include home/reports.html %}
 {% include home/awards.html %}
 {% include home/services.html %}
+{% endcomment %}
 {% include music-player.html %}
 
 <script src="{{ '/assets/js/home-tabs.js' | relative_url }}" defer></script>
