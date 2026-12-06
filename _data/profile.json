@@ -1,0 +1,28 @@
+{
+  "roles": [
+    {
+      "title": "Your Academic Role",
+      "organization": "Your University",
+      "url": "https://example.org/"
+    },
+    {
+      "title": "Your Research Role",
+      "organization": "Your Research Lab",
+      "url": "https://example.org/"
+    }
+  ],
+  "intro_html": "<p>Introduce yourself here. Describe <strong>your research area</strong>, the questions you study, and the methods you use.</p>",
+  "motto": "Your motto or photo caption",
+  "bios": [
+    {
+      "lang": "en",
+      "label": "English",
+      "html": "<p>Write your English biography here. Introduce your background, your current work, and the topics you would like to collaborate on.</p>"
+    },
+    {
+      "lang": "zh-CN",
+      "label": "中文",
+      "html": "<p>在这里填写你的中文介绍，包括学术背景、目前的研究方向，以及希望交流或合作的话题。</p>"
+    }
+  ]
+}

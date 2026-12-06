@@ -1,0 +1,40 @@
+<section class="home-publications" aria-labelledby="publications">
+  <h2 id="publications">Publications</h2>
+  {% assign featured_papers = site.data.publications | where: 'featured', true %}
+  {% assign core_papers = site.data.publications | where_exp: 'paper', 'paper.core_venue' | concat: featured_papers | uniq %}
+  {% if core_papers.size > 0 %}
+  <section class="accepted-papers" aria-labelledby="core-papers-heading">
+    <div class="accepted-papers-heading">
+      <h3 id="core-papers-heading">Core Papers</h3>
+      <span>{{ core_papers.size }} {% if core_papers.size == 1 %}paper{% else %}papers{% endif %}</span>
+    </div>
+    <dl class="accepted-papers-grid">
+      {% assign venues = core_papers | group_by_exp: 'paper', 'paper.core_venue | default: paper.venue' %}
+      {% for venue in venues %}
+      <div class="accepted-venue">
+        <dt>{{ venue.name | escape }} × {{ venue.size }}</dt>
+        <dd>
+          {%- for paper in venue.items -%}
+          {% assign paper_id = paper.id | default: paper.title | slugify %}
+          <a href="#paper-{{ paper_id }}">{{ paper.short_title | default: paper.title | escape }}</a>{% unless forloop.last %}, {% endunless %}
+          {%- endfor -%}
+        </dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if site.data.publications.size > 0 %}
+  <p class="publication-author-key">* Equal contribution · † Corresponding author · ‡ Project leader</p>
+  {% assign categories = site.data.publications | group_by_exp: 'paper', 'paper.research_category | default: "Research papers"' %}
+  {% for category in categories %}
+  <section class="publication-category" aria-labelledby="publication-category-{{ forloop.index }}">
+    <h3 class="publication-category-heading" id="publication-category-{{ forloop.index }}">{{ category.name | escape }}</h3>
+    {% for paper in category.items %}
+    {% include home/publication-card.html publication=paper %}
+    {% endfor %}
+  </section>
+  {% endfor %}
+  {% endif %}
+</section>
