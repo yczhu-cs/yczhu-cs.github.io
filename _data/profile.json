@@ -12,12 +12,12 @@
     {
       "lang": "en",
       "label": "English",
-      "html": "<p>I am an incoming M.S. student at East China Normal University (ECNU) and currently an undergraduate at Xiangtan University. My research focuses on embodied AI, active perception, and multimodal learning.</p>"
+      "html": "<p>I am an incoming M.S. student at <a href='https://dmcv.sjtu.edu.cn/'>DMCVLab</a>, East China Normal University (ECNU). I am currently pursuing my B.Eng. in Communication Engineering at <a href='https://www.xtu.edu.cn/'>Xiangtan University</a>.</p><p>My previous research focused on multimodal learning and audio-visual understanding, particularly robust cross-modal alignment, temporal correspondence, and event-level representation learning. These experiences have shaped my interest in how intelligent systems acquire, integrate, and reason over heterogeneous sensory information.</p><p>My current research interests lie in <strong>Embodied AI, Active Perception, and Multimodal Learning</strong>. I am particularly interested in how embodied agents can leverage semantic priors, multimodal observations, and memory to actively acquire information and make decisions in partially observable environments. I also explore vision-language-action models and world models as potential approaches to bridging perception, reasoning, and action.</p><p>My long-term goal is to develop autonomous intelligent agents that not only understand the physical world but also know when and how to perceive, interact with, and act within it.</p>"
     },
     {
       "lang": "zh-CN",
       "label": "中文",
-      "html": "<p>我是华东师范大学准硕士研究生，目前本科就读于湘潭大学。我的研究方向主要包括具身智能、主动感知与多模态学习。</p>"
+      "html": "<p>我是华东师范大学 <a href='https://dmcv.sjtu.edu.cn/'>DMCVLab</a> 准硕士研究生，目前本科就读于<a href='https://www.xtu.edu.cn/'>湘潭大学</a>通信工程专业。</p><p>此前，我的科研工作主要围绕多模态学习与音视频理解展开，重点关注鲁棒跨模态对齐、时序对应关系建模以及事件级表征学习。这些研究经历促使我进一步思考智能系统如何获取、融合并理解不同模态的感知信息。</p><p>目前，我的研究兴趣主要包括<strong>具身智能、主动感知与多模态学习</strong>。我尤其关注在部分可观测环境中，具身智能体如何利用语义先验、多模态观测与记忆，自主获取有效信息并进行决策。同时，我也关注视觉-语言-动作模型（VLA）与世界模型（World Models），探索感知、推理与行动之间的关联。</p><p>我的长期研究目标是构建能够自主理解物理世界，并能够决定何时以及如何感知、交互与行动的智能体。</p>"
     }
   ]
 }

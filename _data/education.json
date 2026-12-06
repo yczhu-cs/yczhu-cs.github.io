@@ -6,21 +6,21 @@
     "organization": "Xiangtan University",
     "url": "https://www.xtu.edu.cn/",
     "logo": "/images/xtu.png",
-    "degree": "B.Eng. in Communication Engineering",
+    "degree": "B.E. in Communication Engineering",
     "date_start": "09/2023",
-    "date_end": "06/2027",
-    "details_html": ""
+    "date_end": "Present",
+    "details_html": "<a href='https://aei.xtu.edu.cn/'>College of Automation and Electronic Information</a>"
   },
   {
     "id": "graduate",
     "tab_label": "Master's",
-    "years": "2027–",
+    "years": "2027–2030",
     "organization": "East China Normal University",
     "url": "https://www.ecnu.edu.cn/",
     "logo": "/images/ecnu.png",
-    "degree": "Incoming M.S. Student",
-    "date_start": "09/2027",
+    "degree": "",
+    "date_start": "Incoming",
     "date_end": "",
-    "details_html": "Research interests: Embodied AI and Active Perception."
+    "details_html": "<strong>M.S. at <a href='https://www.cs.ecnu.edu.cn/'>School of Computer Science and Technology</a></strong>"
   }
 ]
