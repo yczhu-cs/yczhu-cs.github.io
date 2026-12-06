@@ -11,7 +11,7 @@ repository: "yczhu-cs/yczhu-cs.github.io"
 author:
   name: *name
   name_zh: "朱煜程"
-  avatar: placeholders/avatar.svg
+  avatar: avatar.jpg
   bio: "Embodied AI · Active Perception"
   location: "Shanghai, China"
   email: "yczhu.cs@gmail.com"
